@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MakerAzoooz Auto Clicker</string>
+    <string name="overlay_channel_name">الأدوات العائمة</string>
+    <string name="overlay_channel_description">إشعار حالة الأدوات العائمة المرئية والمؤقت داخل MakerAzoooz Auto Clicker</string>
+    <string name="overlay_notification_title">MakerAzoooz نشط</string>
+    <string name="overlay_notification_text_both">الدائرة والمربع العائمان قيد العرض</string>
+    <string name="overlay_notification_text_circle">الدائرة العائمة قيد العرض</string>
+    <string name="overlay_notification_text_square">المربع العائم قيد العرض</string>
+    <string name="overlay_notification_action_hide">إخفاء الكل</string>
+    <string name="overlay_notification_action_open">فتح التطبيق</string>
+</resources>

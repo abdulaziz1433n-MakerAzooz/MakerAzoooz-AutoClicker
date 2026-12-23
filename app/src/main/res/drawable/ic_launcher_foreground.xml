@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Secondary floating rounded square marker (back-right) -->
+    <path
+        android:fillColor="#2622D3EE"
+        android:pathData="M58,31 L73,31 A6,6 0,0 1,79 37 L79,52 A6,6 0,0 1,73 58 L58,58 A6,6 0,0 1,52 52 L52,37 A6,6 0,0 1,58 31 Z"
+        android:strokeWidth="2.8"
+        android:strokeColor="#67E8F9" />
+
+    <!-- Primary floating outer ring -->
+    <path
+        android:fillColor="#1A06B6D4"
+        android:pathData="M48,58m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0"
+        android:strokeWidth="3.8">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="68"
+                android:endY="78"
+                android:startX="28"
+                android:startY="38"
+                android:type="linear">
+                <item android:color="#67E8F9" android:offset="0" />
+                <item android:color="#06B6D4" android:offset="0.5" />
+                <item android:color="#3B82F6" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Precision crosshair ticks -->
+    <path
+        android:pathData="M48,34 L48,40 M48,76 L48,82 M24,58 L30,58 M66,58 L72,58"
+        android:strokeWidth="2.8"
+        android:strokeColor="#E0F7FA"
+        android:strokeLineCap="round" />
+
+    <!-- Inner bright core dot -->
+    <path
+        android:pathData="M48,58m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="55"
+                android:endY="65"
+                android:startX="41"
+                android:startY="51"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0" />
+                <item android:color="#22D3EE" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Small accent sparkle in square -->
+    <path
+        android:fillColor="#E0F7FA"
+        android:pathData="M65.5,41.5m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+</vector>
